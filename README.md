@@ -71,6 +71,15 @@ Rscript tests/reference/capture_reference.R . /tmp/piRNAi_now
 diff -r tests/reference/expected /tmp/piRNAi_now && echo identical
 ```
 
+## Results compared with the screenshots in the paper
+The screenshots of the app in the paper (Extended Data Fig. 6) were made with the database of 2 November 2021, which was incomplete: for *him-5*
+isoform D1086.4a it listed 169 candidate 20-mers, today 207. The database was completed on 8 and 9 December 2021, just after the paper was accepted:
+2,500 files and about 7.3 million rows were added (11,914 files differ from November 2021). **No entry that existed in November 2021 was changed
+or removed** (checked for every file with git), so every sg-piRNA that the earlier version proposed is still in the database with the same level of
+uniqueness. Because the app chooses among all candidates, it can now propose different, equally valid sg-piRNAs from those in the screenshots. For
+*him-5* (stringent, distributed) the screenshot's six sg-piRNAs (positions 60, 118, 167, 289, 562 and 613) are reproduced exactly by the November 2021
+database and the app's rule; today's database gives 60, 132, 266, 455, 604 and 733.
+
 ## How the database was made
 The scripts in `src/` produce the `DataBase` folder from the results of [piRNAi-DB](https://github.com/christianfj/piRNAi-DB) (BLAST) and
 [CelegansHammingAlignments](https://github.com/christianfj/CelegansHammingAlignments) (Hamming distances). The raw genome and transcript files are not
