@@ -1,0 +1,104 @@
+##### AdvancedErrorMessage
+
+
+##### AdvancedFragment
+Recoded piRNA ClusterF
+caaaaaacaatacgtcccttatcttctggaatcagctcattgtgctcatcggagctatccgcaccgtcaactatactcgctagatcttccgtgttctgatcttgagtgtatagtggaggggggtcaacctgaaatttcagatttttgttgAACAGTTGGTCGCATCGCCGactgttttagaagtgatgagtcttattataataacttgttgaaactgtggatttatattttttaaaaattaccggcgaaattgattcataatctcttattaccatagttaaagtctctagaataagcacaaaactactaaagtttgtaaaataattgaatatgccacaactgataagagactttttcctcttatcagcataaagtccaaagcgataaaattcaaaagagacaagtacaaatgtatattaatctgctttgttggaaaaaaattaaactttttatctaaacctgtcattgatccaaaagattaagtttcctgcaaaattgtttcgaaatattattgtgattgaaacttttgactttttcaacttatcaataagtcattggcttaagataaagtaatcaatCAAAAAATATGGGCCATCGGcgcgctcagcactcaatttctgcccaaatagttTGCAGAGAGATCAGTAGGTGattgagtatctaaatgaaaacctaaaatatgaacagttagaaacaggaaatttttgaaaagttaaaaaacaacctatacaattaatttccaagaaaaatttaacaatcgattttcatttctgaaatcccaaaatcggtgaattcttgatgaaaatgcatttgaaaatacaattttgttttaAACCTTTCTATGCAAAGCTCatctaattagatatgcaagcctaatatttgtatcattcttgaaactgtaaataaaaaatgtttgcaaaaaaaatcaattttttagcgaatgttaacataaaaccttaaatttttctgggttttgaccgtttctcatatttcaaaaCCAAGTATTCCTCAAAGCCCatcgatCGATCACTGTTGACAATCACaaaaaatatgctgaaacgtgattgctttttgtgcttttttatacaagtttgcaatcgcacaaatcatatgaaaaattattaagcacgcttaaactatgtgatctgaaatacgaaaactagtatacgttaaacaggaaaaaaaaatcaactgtttcaaaatttgtgtttaatcaaattaaagttgctattccgatCCACACATTCTACGTGCCGGtaatagttaattttcaaaatagaaagttttaaaacatcctgtttcggtatgctgatttttacagactccactttgtagttaactACCAGGCAGGTTTTTCGTGAggacagaaatattgatattttgccagttaccaggaaaataaattattctttgcaacatctgactttaagaataaaaactcacaaattccttttccatttctgaaatattttagtgtcctcttcccgcaaccactccctgtaaatcgaaaa
+
+##### construct.txt (GenBank file)
+LOCUS     ClusterF_     1511bp ds-DNA     linear <DATE>
+DEFINITION     .
+ACCESSION     .
+VERSION     .
+SOURCE     .
+ORGANISM     Caenorhabditis
+COMMENT     Recoded ClusterF via Advanced Search.
+COMMENT     sg-piRNA 1 CGGCGATGCGACCAACTGTT
+COMMENT     sg-piRNA 2 CAAAAAATATGGGCCATCGG
+COMMENT     sg-piRNA 3 CACCTACTGATCTCTCTGCA
+COMMENT     sg-piRNA 4 GAGCTTTGCATAGAAAGGTT
+COMMENT     sg-piRNA 5 GGGCTTTGAGGAATACTTGG
+COMMENT     sg-piRNA 6 CGATCACTGTTGACAATCAC
+COMMENT     sg-piRNA 7 CCACACATTCTACGTGCCGG
+COMMENT     sg-piRNA 8 ACCAGGCAGGTTTTTCGTGA
+COMMENT     Generated using wormbuilder.org/piRNAi/
+COMMENT     Priyadarshini et al., (2022), Reprogramming the piRNA pathway for multiplexed and transgenerational gene silencing in C. elegans. Nature Methods.
+COMMENT     ApEinfo:methylated:1
+FEATURES             Location/Qualifiers
+     primer_bind     complement(151..170)
+                          /locus_tag="sg-piRNA 1"
+                          /ApEinfo_label="sg-piRNA 1"
+                     /ApEinfo_fwdcolor="#00ff00"
+                     /ApEinfo_revcolor="#ff0000"
+                     /ApEinfo_graphicformat="arrow_data {{0 0.5 0 1 2 0 0 -1 0 -0.5} {} 0} width 5 offset 0"
+     primer_bind     579..598
+                          /locus_tag="sg-piRNA 2"
+                          /ApEinfo_label="sg-piRNA 2"
+                     /ApEinfo_fwdcolor="#00ff00"
+                     /ApEinfo_revcolor="#ff0000"
+                     /ApEinfo_graphicformat="arrow_data {{0 0.5 0 1 2 0 0 -1 0 -0.5} {} 0} width 5 offset 0"
+     primer_bind     complement(632..651)
+                          /locus_tag="sg-piRNA 3"
+                          /ApEinfo_label="sg-piRNA 3"
+                     /ApEinfo_fwdcolor="#00ff00"
+                     /ApEinfo_revcolor="#ff0000"
+                     /ApEinfo_graphicformat="arrow_data {{0 0.5 0 1 2 0 0 -1 0 -0.5} {} 0} width 5 offset 0"
+     primer_bind     complement(833..852)
+                          /locus_tag="sg-piRNA 4"
+                          /ApEinfo_label="sg-piRNA 4"
+                     /ApEinfo_fwdcolor="#00ff00"
+                     /ApEinfo_revcolor="#ff0000"
+                     /ApEinfo_graphicformat="arrow_data {{0 0.5 0 1 2 0 0 -1 0 -0.5} {} 0} width 5 offset 0"
+     primer_bind     complement(998..1017)
+                          /locus_tag="sg-piRNA 5"
+                          /ApEinfo_label="sg-piRNA 5"
+                     /ApEinfo_fwdcolor="#00ff00"
+                     /ApEinfo_revcolor="#ff0000"
+                     /ApEinfo_graphicformat="arrow_data {{0 0.5 0 1 2 0 0 -1 0 -0.5} {} 0} width 5 offset 0"
+     primer_bind     1024..1043
+                          /locus_tag="sg-piRNA 6"
+                          /ApEinfo_label="sg-piRNA 6"
+                     /ApEinfo_fwdcolor="#00ff00"
+                     /ApEinfo_revcolor="#ff0000"
+                     /ApEinfo_graphicformat="arrow_data {{0 0.5 0 1 2 0 0 -1 0 -0.5} {} 0} width 5 offset 0"
+     primer_bind     1238..1257
+                          /locus_tag="sg-piRNA 7"
+                          /ApEinfo_label="sg-piRNA 7"
+                     /ApEinfo_fwdcolor="#00ff00"
+                     /ApEinfo_revcolor="#ff0000"
+                     /ApEinfo_graphicformat="arrow_data {{0 0.5 0 1 2 0 0 -1 0 -0.5} {} 0} width 5 offset 0"
+     primer_bind     1342..1361
+                          /locus_tag="sg-piRNA 8"
+                          /ApEinfo_label="sg-piRNA 8"
+                     /ApEinfo_fwdcolor="#00ff00"
+                     /ApEinfo_revcolor="#ff0000"
+                     /ApEinfo_graphicformat="arrow_data {{0 0.5 0 1 2 0 0 -1 0 -0.5} {} 0} width 5 offset 0"
+ORIGIN
+     1 caaaaaacaa tacgtccctt atcttctgga atcagctcat tgtgctcatc ggagctatcc
+    61 gcaccgtcaa ctatactcgc tagatcttcc gtgttctgat cttgagtgta tagtggaggg
+   121 gggtcaacct gaaatttcag atttttgttg AACAGTTGGT CGCATCGCCG actgttttag
+   181 aagtgatgag tcttattata ataacttgtt gaaactgtgg atttatattt tttaaaaatt
+   241 accggcgaaa ttgattcata atctcttatt accatagtta aagtctctag aataagcaca
+   301 aaactactaa agtttgtaaa ataattgaat atgccacaac tgataagaga ctttttcctc
+   361 ttatcagcat aaagtccaaa gcgataaaat tcaaaagaga caagtacaaa tgtatattaa
+   421 tctgctttgt tggaaaaaaa ttaaactttt tatctaaacc tgtcattgat ccaaaagatt
+   481 aagtttcctg caaaattgtt tcgaaatatt attgtgattg aaacttttga ctttttcaac
+   541 ttatcaataa gtcattggct taagataaag taatcaatCA AAAAATATGG GCCATCGGcg
+   601 cgctcagcac tcaatttctg cccaaatagt tTGCAGAGAG ATCAGTAGGT Gattgagtat
+   661 ctaaatgaaa acctaaaata tgaacagtta gaaacaggaa atttttgaaa agttaaaaaa
+   721 caacctatac aattaatttc caagaaaaat ttaacaatcg attttcattt ctgaaatccc
+   781 aaaatcggtg aattcttgat gaaaatgcat ttgaaaatac aattttgttt taAACCTTTC
+   841 TATGCAAAGC TCatctaatt agatatgcaa gcctaatatt tgtatcattc ttgaaactgt
+   901 aaataaaaaa tgtttgcaaa aaaaatcaat tttttagcga atgttaacat aaaaccttaa
+   961 atttttctgg gttttgaccg tttctcatat ttcaaaaCCA AGTATTCCTC AAAGCCCatc
+  1021 gatCGATCAC TGTTGACAAT CACaaaaaat atgctgaaac gtgattgctt tttgtgcttt
+  1081 tttatacaag tttgcaatcg cacaaatcat atgaaaaatt attaagcacg cttaaactat
+  1141 gtgatctgaa atacgaaaac tagtatacgt taaacaggaa aaaaaaatca actgtttcaa
+  1201 aatttgtgtt taatcaaatt aaagttgcta ttccgatCCA CACATTCTAC GTGCCGGtaa
+  1261 tagttaattt tcaaaataga aagttttaaa acatcctgtt tcggtatgct gatttttaca
+  1321 gactccactt tgtagttaac tACCAGGCAG GTTTTTCGTG Aggacagaaa tattgatatt
+  1381 ttgccagtta ccaggaaaat aaattattct ttgcaacatc tgactttaag aataaaaact
+  1441 cacaaattcc ttttccattt ctgaaatatt ttagtgtcct cttcccgcaa ccactccctg
+  1501 taaatcgaaa a
+//
+
