@@ -276,7 +276,14 @@ tr:nth-child(even) {
     <td><a href=\"https://zenodo.org/records/24770210/files/mNeonGreen_Dickinson.ape?download=1\">mNeonGreen.gb</a></td>
   </tr>
 </table>
-                      </p>")
+                      </p>
+                      <p align=\"justify\"><small>The files above are archived with a permanent DOI on Zenodo:
+                      <a href=\"https://doi.org/10.5281/zenodo.24770210\">10.5281/zenodo.24770210</a>.
+                      <br>Sources: the GFP (S65C) sequence is from the Fire Lab <i>C. elegans</i> Vector Kit, a gift from Andrew Fire
+                      (Addgene kit # 1000000001, <a href=\"https://www.addgene.org/kits/firelab/\">addgene.org/kits/firelab</a>);
+                      ce-GFP and ce-TagRFP-T: Aljohani <i>et al.</i> 2020, Nat Commun 11:6300;
+                      mCherry (Oegema lab): Green <i>et al.</i> 2008, Methods Cell Biol 85:179-218;
+                      mKate2 and mNeonGreen (Goldstein lab): Heppert <i>et al.</i> 2016, Mol Biol Cell 27:3385-3394.</small></p>")
                      )
             ),
             ###About
@@ -286,21 +293,24 @@ tr:nth-child(even) {
                          HTML("<p align=\"justify\">
                       This website was generated via custom modified css/html code running in R via the shiny library.
                  <br>All the templates, libraries, and programs used to produce this site are under the MIT and GNU licenses.
-                    <br>While the rationale behind the app is described in the background section, its implementation can be found at <a href=\"https://www.researchgate.net/profile/Amhed_Vargas_Velazquez\">Amhed Missael Vargas Velazquez</a> | <a href=\"https://github.com/AmhedVargas\">Github account</a></p>"),
+                    <br>While the rationale behind the app is described in the background section, its implementation can be found at <a href=\"https://www.researchgate.net/profile/Amhed_Vargas_Velazquez\">Amhed Missael Vargas Velazquez</a> | <a href=\"https://github.com/AmhedVargas\">Github account</a>
+                    <br>The app was developed by Amhed M. Vargas-Velazquez in the Froekjaer-Jensen laboratory at KAUST
+                    (contact: <a href=\"mailto:amhed.velazquez@kaust.edu.sa\">amhed.velazquez@kaust.edu.sa</a>). The source code is archived at
+                    <a href=\"https://github.com/christianfj/piRNAi\">github.com/christianfj/piRNAi</a>.</p>"),
                          h3("The Laboratory of Synthetic Genome Biology"),
                          HTML("<p align=\"justify\">
                  The Laboratory of Synthetic Genome Biology is located in building 2 - level 3 (Ibn Al-Haytham – Above Spine) at King Abdullah University of Science and Technology (KAUST).
                  <br><i>Contact info</i>:<br>Christian-Froekjaer Jensen, Ph.D. 
                  <br>Assistant Professor of Bioscience
                  <br>Laboratory of Synthetic Genome Biology
-                 <br>Email: <a href=\"mailto:cfjensen@kaust.edu.sa\">cfjensen@kaust.edu.sa</a>
+                 <br>Email: <a href=\"mailto:christianfj@gmail.com\">christianfj@gmail.com</a>
                       </p>")
                      )
             )
         ),
         hr(),
         HTML("<a href=\"http://www.wormbuilder.org/\">Wormbuilder</a><br>"),
-        HTML("<a href=\"mailto:cfjensen@kaust.edu.sa\">Contact us!</a>")
+        HTML("<a href=\"mailto:christianfj@gmail.com\">Contact us!</a>")
         
     )
 )
