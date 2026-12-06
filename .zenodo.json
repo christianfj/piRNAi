@@ -1,0 +1,37 @@
+{
+  "title": "piRNAi: a design tool for piRNA-mediated interference in C. elegans",
+  "upload_type": "software",
+  "description": "<p>A Shiny app that designs the synthetic DNA fragments for piRNA interference (piRNAi), a method that silences germline genes in <i>C. elegans</i> with synthetic guide piRNAs (sg-piRNAs). It chooses six specific 20-mers for a gene (or takes the user's own), writes the transgene as an annotated GenBank file, and includes a database of target sequences for <i>C. elegans</i> and <i>C. briggsae</i> (WormBase WS270).</p><p>Developed by Amhed M. Vargas-Velazquez in the Fr&oslash;kj&aelig;r-Jensen laboratory (KAUST) for Priyadarshini et al. 2022, Nature Methods 19:187-194; archived by Christian Fr&oslash;kj&aelig;r-Jensen. This release adds a Docker image (amd64 and arm64) that gives exactly the results of the original app for 375 reference inputs, and a Quick start for biologists. Run it with <code>docker run -p 3838:3838 ghcr.io/christianfj/pirnai:v1.0.0</code>; a saved copy of each image is attached to this record.</p>",
+  "creators": [
+    {
+      "name": "Vargas-Velazquez, Amhed M.",
+      "affiliation": "King Abdullah University of Science and Technology (KAUST)"
+    },
+    {
+      "name": "Frøkjær-Jensen, Christian",
+      "affiliation": "King Abdullah University of Science and Technology (KAUST)"
+    }
+  ],
+  "license": "GPL-3.0-only",
+  "keywords": [
+    "C. elegans",
+    "piRNA",
+    "piRNAi",
+    "gene silencing",
+    "transgene design"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "10.1038/s41592-021-01369-z",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "relation": "isSupplementedBy",
+      "identifier": "10.5281/zenodo.24770210",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ]
+}
