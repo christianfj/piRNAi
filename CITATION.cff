@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the Nature Methods paper (the preferred citation below)."
+title: "piRNAi: a design tool for piRNA-mediated interference in C. elegans"
+type: software
+authors:
+  - family-names: "Vargas-Velazquez"
+    given-names: "Amhed M."
+    email: "amhed.velazquez@kaust.edu.sa"
+  - family-names: "Frøkjær-Jensen"
+    given-names: "Christian"
+    email: "christianfj@gmail.com"
+license: GPL-3.0-only
+repository-code: "https://github.com/christianfj/piRNAi"
+url: "https://www.wormbuilder.org/piRNAi/"
+abstract: >-
+  A Shiny app that designs the synthetic DNA fragments for piRNA interference (piRNAi), which silences germline genes in
+  C. elegans with synthetic guide piRNAs. It chooses six specific 20-mers for a gene (or takes the user's own), writes the
+  transgene as an annotated GenBank file, and includes a database of target sequences for C. elegans and C. briggsae (WormBase WS270).
+  Developed by Amhed M. Vargas-Velazquez in the Frøkjær-Jensen laboratory; archived by Christian Frøkjær-Jensen.
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Priyadarshini"
+      given-names: "Monika"
+    - family-names: "Ni"
+      given-names: "Julie Zhouli"
+    - family-names: "Vargas-Velazquez"
+      given-names: "Amhed M."
+    - family-names: "Gu"
+      given-names: "Sam Guoping"
+    - family-names: "Frøkjær-Jensen"
+      given-names: "Christian"
+  title: "Reprogramming the piRNA pathway for multiplexed and transgenerational gene silencing in C. elegans"
+  journal: "Nature Methods"
+  volume: 19
+  start: 187
+  end: 194
+  year: 2022
+  doi: "10.1038/s41592-021-01369-z"

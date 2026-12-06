@@ -1,56 +1,95 @@
-# piRNAi app
-Shiny app that aids the design of synthetic fragments required for piRNA interference. See the app in action [here](https://wormbuilder.dev/piRNAi_dev/). Also, see the [piRNA-DB repository](https://github.com/AmhedVargas/piRNAi-DB) for more information regarding the creation of target sequences.
+# piRNAi: design of piRNA-mediated interference transgenes in *C. elegans*
 
-## General description
-Piwi-interacting RNAs, or simply piRNAs, are a class of small RNAs (21 nucleotides long) that are active in the *C. elegans* germline and act in the regulation of gene expression. One of the mechanisms by which they can perfom this control is by targeting cytosolic mRNA transcripts by means Watson-Crick pairing. Knowing the rules of pairing allows to design synthetic piRNAs that can potentially silence any gene endogenous or exogenous to *C.elegans*. Indeed this reasoning is the basis for a novel method of germline-specific gene regulation in *C. elegans* denominated piRNA interfence (piRNAi).
+A Shiny app that designs the synthetic DNA fragments needed for **piRNA interference (piRNAi)**, a method that silences germline genes
+in *C. elegans* with synthetic guide piRNAs (sg-piRNAs). You type a gene, the app chooses six 20-base sg-piRNAs that are specific to it,
+and gives you the sequence of the transgene to order, as an annotated GenBank file.
 
-This app constitutes the first tool that aid in the design of piRNAi fragments targeting endogenous *C. elegans* and *C. briggsae* genes. 
+* **The method and the paper:** Priyadarshini, M., Ni, J.Z., Vargas-Velazquez, A.M., Gu, S.G. and Frøkjær-Jensen, C. (2022).
+  *Reprogramming the piRNA pathway for multiplexed and transgenerational gene silencing in C. elegans.* Nature Methods 19:187-194.
+  [doi:10.1038/s41592-021-01369-z](https://doi.org/10.1038/s41592-021-01369-z)
+* **Online version:** [www.wormbuilder.org/piRNAi](https://www.wormbuilder.org/piRNAi/) (hosted by the laboratory; it may be retired without
+  notice, so this repository is the permanent way to use the tool).
+* **Downloads of the app** (guide-piRNA tracks for WormBase WS270 and the annotated fluorophore sequences), with a permanent DOI:
+  [10.5281/zenodo.24770210](https://doi.org/10.5281/zenodo.24770210)
 
-## Structure of the repository
-The shiny app core lies onto two R scripts, the "server.R" and "ui.R" codes, and a text-based database of piRNAi target sequences (contained within the "DataBase" folder). While the ui code handles the user queries, the server code computes them and load one fragment of the database via un unique identifier (see below).
+## Who made it
+Developed by **Amhed M. Vargas-Velazquez** in the Frøkjær-Jensen laboratory (Laboratory of Synthetic Genome Biology, KAUST), as part of the
+paper above. This copy of the repository keeps his history; it is archived and maintained for the scientific record by Christian
+Frøkjær-Jensen. The changes made since the last commit of the live app are listed under "What changed in this copy".
 
-**Basic processing diagram**
+## This repository and its relatives
+The project grew in several repositories. This one is the latest version of the app, the one that runs online.
 
-ui.R: Display list of available genes -> User query: Select gene and isoform -> server.R: Load piRNA sequences by gene and isoform and compute best piRNAi sequences given user input -> ui.R: Display results
+| Repository | What it is |
+|---|---|
+| **piRNAi** (this one) | the app, version of August 2022, with its database of target sequences |
+| [piRNAiBuilder](https://github.com/christianfj/piRNAiBuilder) | the first version of the app (2020); the paper's Code availability section cites it. Superseded by this repository |
+| [piRNAi-DB](https://github.com/christianfj/piRNAi-DB) | the first method (BLAST) for finding unique 20-mers, used to build the early database |
+| [CelegansHammingAlignments](https://github.com/christianfj/CelegansHammingAlignments) | the C++ program for the exhaustive Hamming-distance search that made the final database |
+| [piRNAi_reprogramming](https://github.com/christianfj/piRNAi_reprogramming) | the analysis of the sequencing data of the paper (GEO [GSE165210](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165210)); also archived at [10.5281/zenodo.5599659](https://doi.org/10.5281/zenodo.5599659) |
 
-Please note that the database is composed of 66542 text files (one per isoform of a given *C. elegans* or *C. briggsae* gene) which contains piRNAi sequences, their location and their level of uniqueness. Instead of using any kind of structured database format, using simple text files requires no additional instalation without sacrificing too much computational performance.
+## How the app works
+The app consists of two R scripts, `ui.R` (what the user sees) and `server.R` (the computation), and a text-based database of piRNAi
+target sequences in the `DataBase` folder: one text file per isoform of a *C. elegans* or *C. briggsae* gene (51,725 files:
+28,113 *C. elegans* and 23,612 *C. briggsae* isoforms), each listing the 20-mers with their position, GC content and level of uniqueness
+(the smallest number of mismatches to any other protein-coding gene, computed with an exhaustive Hamming-distance search on the WormBase annotations, WS270 for *C. elegans* and WS190 for *C. briggsae*).
+Plain text files need no database software to install.
 
-## Dependencies
-**R**
+`ui.R`: choose a gene and isoform -> `server.R`: read that isoform's file and select the best 20-mers for the chosen settings -> `ui.R`: show them
+and offer the annotated GenBank file. Everything the design does is deterministic: the same input always gives the same output.
 
-While the program has been succesfully tested in R 3.6.1 (2019-07-05, and later versions) on a x86_64-pc-linux-gnu platform, the application should work fine in any other version as long as the following libraries are succesfully installed:
+**Designer tab.** *Simple:* type a gene name, a WormBase ID or a transcript name, choose the isoform and the specificity (at least 4, 3 or 2 mismatches
+to every other gene), whether the sg-piRNAs are spread over the cDNA or near its 3' end, the 5' uracil complementarity (no preference, or cytosine), and optionally a negative control
+(sg-piRNAs in the sense orientation). *Advanced:* type your own 20-mers into one of five piRNA clusters, or search the database for 20-mers that fit,
+or choose the ready-made sg-piRNAs for common fluorophores. **Downloads tab:** the guide-piRNA tracks and the annotated fluorophore sequences.
 
-*   install.packages("shiny")
-*   install.packages("shinythemes")
-*   install.packages("DT")
-*   install.packages("Biostrings")
+## Run it yourself
+You need R (4.x) and these packages. `Biostrings` is a Bioconductor package, so it is not installed with `install.packages` alone:
 
-## Deployment and implementation
-You can see the app in action by going to [here](https://wormbuilder.dev/piRNAi_dev/).
+```r
+install.packages(c("shiny", "shinythemes", "DT", "BiocManager"))
+BiocManager::install("Biostrings")
+```
 
-To run the app locally, make sure you have installed R along with all its dependences. Follow by cloning this repository:
+Then, in a terminal:
 
-`git clone https://github.com/AmhedVargas/piRNAi_dev`
+```sh
+git clone https://github.com/christianfj/piRNAi
+cd piRNAi
+R -e "shiny::runApp('.', host = '127.0.0.1', port = 5100)"
+```
 
-Run the program via command line specifying an open port, e.g., 5100, and open a web browser to access the app.
+and open <http://127.0.0.1:5100> in a web browser. (The app keeps a temporary folder per visit in `WorkingSpace/users/` and removes it when the visit ends.)
+It was written with R 3.6 and has been checked with R 4.5.3 (shiny 1.14.0, Bioconductor 3.22).
 
-`R -e "shiny::runApp('piRNAi_dev',host="0.0.0.0",port=5100)"`
+## Check that your copy gives the same results
+`tests/reference/` holds the output of the unmodified app for 375 fixed inputs (336 simple designs, the advanced constructs for all five clusters, the gene
+and fluorophore searches) and the script that reproduces it:
 
-Alternatively, you can run the app in a graphical environment such as Rstudio.
+```sh
+Rscript tests/reference/capture_reference.R . /tmp/piRNAi_now
+diff -r tests/reference/expected /tmp/piRNAi_now && echo identical
+```
 
-## Usage
-**Designer tab**
-Simple design: Write the name or the WormBaseID of a *C. elegans/C. briggsae* gene. Follow by selecting an isoform to target and the specificity required, then let the program do the rest.
-Advanced design: In this form you can either write the piRNAi target sequences you want to use in a given piRNA cluster (4 options each with different piRNA disposition), or search across the piRNAi target database sequences that fit your needs.
+## How the database was made
+The scripts in `src/` produce the `DataBase` folder from the results of [piRNAi-DB](https://github.com/christianfj/piRNAi-DB) (BLAST) and
+[CelegansHammingAlignments](https://github.com/christianfj/CelegansHammingAlignments) (Hamming distances). The raw genome and transcript files are not
+part of this repository (they come from WormBase WS270 and WS190).
 
-## Construction of piRNAi text-based database from piRNAi-DB tracks and Hamming distance computations
-In the "src" folder you can find the scripts required to produce the "DataBase" directory. However, please note that it requires as input the results produced by the [piRNA-DB repository](https://github.com/AmhedVargas/piRNAi-DB).
- 
-## Troubleshoot
+## What changed in this copy
+Changes after the last commit of the live app (`430b573`, 2026-11-30), none of them to the design code (the 375 reference cases are identical):
+the Google Analytics snippet was removed; the download links point to the Zenodo archive instead of an Amazon bucket that is being closed;
+the two fluorophores from the Goldstein lab are labelled correctly; the contact address of the corresponding author is the permanent one; the README was
+corrected (file count, run command, Bioconductor installation) and rewritten; `CITATION.cff` and `tests/reference/` were added.
 
-Please feel free to [e-mail me](mailto:amhed.velazquez@kaust.edu.sa) for any question, doubt or error in the app.
+## Licence
+GNU General Public License v3.0, see [LICENSE](LICENSE).
+
+## Contact
+Questions about the method or the tool: Christian Frøkjær-Jensen, <christianfj@gmail.com>. Questions about the code: Amhed M. Vargas-Velazquez,
+<amhed.velazquez@kaust.edu.sa>.
 
 ## Citation
-Please cite our publication:
-[Priyadarshini, M., Ni, J.Z., Vargas-Velazquez, A.M. et al. Reprogramming the piRNA pathway for multiplexed and transgenerational gene silencing in C. elegans. Nat Methods 2022](https://doi.org/10.1038/s41592-021-01369-z).
-
+Please cite the paper: Priyadarshini, M., Ni, J.Z., Vargas-Velazquez, A.M., Gu, S.G. and Frøkjær-Jensen, C. Reprogramming the piRNA pathway for
+multiplexed and transgenerational gene silencing in *C. elegans*. Nat Methods 19, 187-194 (2022).
+[doi:10.1038/s41592-021-01369-z](https://doi.org/10.1038/s41592-021-01369-z). GitHub's "Cite this repository" button (from `CITATION.cff`) gives the same.
