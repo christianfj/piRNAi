@@ -43,6 +43,19 @@ to every other gene), whether the sg-piRNAs are spread over the cDNA or near its
 (sg-piRNAs in the sense orientation). *Advanced:* type your own 20-mers into one of five piRNA clusters, or search the database for 20-mers that fit,
 or choose the ready-made sg-piRNAs for common fluorophores. **Downloads tab:** the guide-piRNA tracks and the annotated fluorophore sequences.
 
+## Run it with Docker (no R needed)
+The easiest way, and the one that keeps working: one command runs the app and its database as a container that behaves the same on Windows,
+Intel and Apple Silicon Macs and Linux. Step by step, for biologists: [docs/QUICKSTART.md](docs/QUICKSTART.md).
+
+```sh
+docker run -d --name pirnai -p 3838:3838 ghcr.io/christianfj/pirnai:latest      # then open http://localhost:3838
+docker exec pirnai pirnai-check                                                  # optional: repeats the 375 reference cases
+```
+
+Use a fixed version (`ghcr.io/christianfj/pirnai:v1.0.0`) for reproducibility. The image is built from this repository by GitHub Actions: the base image is
+pinned by digest, the CRAN packages by a dated snapshot and Bioconductor by release, it runs without root, and it is only published when the 375 reference
+cases come out exactly as expected inside it (on both amd64 and arm64). Each release also carries a saved copy of the image, archived on Zenodo.
+
 ## Run it yourself
 You need R (4.x) and these packages. `Biostrings` is a Bioconductor package, so it is not installed with `install.packages` alone:
 
