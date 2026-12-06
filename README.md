@@ -115,3 +115,7 @@ Questions about the method or the tool: Christian Frøkjær-Jensen, <christianfj
 Please cite the paper: Priyadarshini, M., Ni, J.Z., Vargas-Velazquez, A.M., Gu, S.G. and Frøkjær-Jensen, C. Reprogramming the piRNA pathway for
 multiplexed and transgenerational gene silencing in *C. elegans*. Nat Methods 19, 187-194 (2022).
 [doi:10.1038/s41592-021-01369-z](https://doi.org/10.1038/s41592-021-01369-z). GitHub's "Cite this repository" button (from `CITATION.cff`) gives the same.
+
+To cite the software itself (the version that you used, with the Docker image archived next to it):
+* version 1.0.0 (released 2026-12-06): [10.5281/zenodo.24889903](https://doi.org/10.5281/zenodo.24889903)
+* all versions (this DOI always points to the latest): [10.5281/zenodo.24889902](https://doi.org/10.5281/zenodo.24889902)

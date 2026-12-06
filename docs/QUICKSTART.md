@@ -5,7 +5,7 @@ app with a mouse click. Everything runs on your own computer: your gene names an
 depends on a web server that someone has to keep running.
 
 **You need:** a Windows, Mac or Linux computer with at least 8 GB of memory and about 6 GB of free disk space, an internet
-connection for the first download (about 1 GB; afterwards the app works without internet), and the free program **Docker Desktop** (step 1).
+connection for the first download (about 600 MB; afterwards the app works without internet), and the free program **Docker Desktop** (step 1).
 
 ## 1. Install Docker Desktop (once)
 
@@ -34,7 +34,7 @@ that run images (for example Podman Desktop or Rancher Desktop) also work, but t
 docker run -d --name pirnai -p 3838:3838 ghcr.io/christianfj/pirnai:latest
 ```
 
-3. **The first time**, the computer downloads the app and its database (about 1 GB, a few minutes). The terminal then prints a
+3. **The first time**, the computer downloads the app and its database (about 600 MB, a few minutes). The terminal then prints a
    long line of letters and digits, and the cursor comes back. That is all: the app is now running in the background.
 4. Open your web browser (Chrome, Firefox, Safari or Edge) and go to **<http://localhost:3838>**. After a few seconds you should see
    the piRNAi page.

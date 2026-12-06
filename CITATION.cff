@@ -14,6 +14,14 @@ authors:
 license: GPL-3.0-only
 repository-code: "https://github.com/christianfj/piRNAi"
 url: "https://www.wormbuilder.org/piRNAi/"
+doi: 10.5281/zenodo.24889902
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24889903
+    description: "Version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.24889902
+    description: "All versions (always the latest)"
 abstract: >-
   A Shiny app that designs the synthetic DNA fragments for piRNA interference (piRNAi), which silences germline genes in
   C. elegans with synthetic guide piRNAs. It chooses six specific 20-mers for a gene (or takes the user's own), writes the
