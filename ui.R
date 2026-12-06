@@ -232,7 +232,7 @@ tr:nth-child(even) {
                          HTML("<br>Bed tracks with <i>C. elegans</i>  (WS270) guide-piRNAs for each specifity criteria.
                               
                               <p align=\"justify\">
-                         <a href=\"https://s3.eu-central-1.amazonaws.com/wormbuilder.dev/Downloads/piRNAi_dev/piRNAi_Cel_WS270.tar.gz\">Download (307 MB)</a><br>
+                         <a href=\"https://zenodo.org/records/24770210/files/piRNAi_Cel_WS270.tar.gz?download=1\">Download (307 MB)</a><br>
                          <br><h3>Sequences</h3>
                          <table>
   <tr>
@@ -243,37 +243,37 @@ tr:nth-child(even) {
   <tr>
     <td>ce-GFP</td>
     <td>Froekjaer-Jensen lab</td>
-    <td><a href=\"https://s3.eu-central-1.amazonaws.com/wormbuilder.dev/Downloads/piRNAi_dev/Apes/ce-GFP_AlJohani.ape\">ce-gfp.gb</a></td>
+    <td><a href=\"https://zenodo.org/records/24770210/files/ce-GFP_AlJohani.ape?download=1\">ce-gfp.gb</a></td>
   </tr>
     <tr>
     <td>ce-tagRFP</td>
     <td>Froekjaer-Jensen lab</td>
-    <td><a href=\"https://s3.eu-central-1.amazonaws.com/wormbuilder.dev/Downloads/piRNAi_dev/Apes/ce-TagRFP-T_AlJohani.ape\">ce-tagRFP-T.gb</a></td>
+    <td><a href=\"https://zenodo.org/records/24770210/files/ce-TagRFP-T_AlJohani.ape?download=1\">ce-tagRFP-T.gb</a></td>
   </tr>
     <tr>
     <td>GFP</td>
     <td>Fire lab</td>
-    <td><a href=\"https://s3.eu-central-1.amazonaws.com/wormbuilder.dev/Downloads/piRNAi_dev/Apes/gfp(S65C_Fire).ape\">gfp(S65C).gb</a></td>
+    <td><a href=\"https://zenodo.org/records/24770210/files/gfp(S65C_Fire).ape?download=1\">gfp(S65C).gb</a></td>
   </tr>
     <tr>
     <td>mCherry</td>
     <td>Oegema lab</td>
-    <td><a href=\"https://s3.eu-central-1.amazonaws.com/wormbuilder.dev/Downloads/piRNAi_dev/Apes/mCherry_Oegema.ape\">mCherry(Oegema).gb</a></td>
+    <td><a href=\"https://zenodo.org/records/24770210/files/mCherry_Oegema.ape?download=1\">mCherry(Oegema).gb</a></td>
   </tr>
     <tr>
     <td>mCherry</td>
     <td>Seydoux lab</td>
-    <td><a href=\"https://s3.eu-central-1.amazonaws.com/wormbuilder.dev/Downloads/piRNAi_dev/Apes/mCherry_Seydoux.ape\">mCherry(Seydoux).gb</a></td>
+    <td><a href=\"https://zenodo.org/records/24770210/files/mCherry_Seydoux.ape?download=1\">mCherry(Seydoux).gb</a></td>
   </tr>
     <tr>
     <td>mKate2</td>
-    <td>Dickinson lab</td>
-    <td><a href=\"https://s3.eu-central-1.amazonaws.com/wormbuilder.dev/Downloads/piRNAi_dev/Apes/mKate2_Dickinson.ape\">mKate2.gb</a></td>
+    <td>Goldstein lab</td>
+    <td><a href=\"https://zenodo.org/records/24770210/files/mKate2_Dickinson.ape?download=1\">mKate2.gb</a></td>
   </tr>
     <tr>
     <td>mNeonGreen</td>
-    <td>Dickinson lab</td>
-    <td><a href=\"https://s3.eu-central-1.amazonaws.com/wormbuilder.dev/Downloads/piRNAi_dev/Apes/mNeonGreen_Dickinson.ape\">mNeonGreen.gb</a></td>
+    <td>Goldstein lab</td>
+    <td><a href=\"https://zenodo.org/records/24770210/files/mNeonGreen_Dickinson.ape?download=1\">mNeonGreen.gb</a></td>
   </tr>
 </table>
                       </p>")
