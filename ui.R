@@ -299,10 +299,9 @@ tr:nth-child(even) {
                     <a href=\"https://github.com/christianfj/piRNAi\">github.com/christianfj/piRNAi</a>.</p>"),
                          h3("The Laboratory of Synthetic Genome Biology"),
                          HTML("<p align=\"justify\">
-                 The Laboratory of Synthetic Genome Biology is located in building 2 - level 3 (Ibn Al-Haytham – Above Spine) at King Abdullah University of Science and Technology (KAUST).
-                 <br><i>Contact info</i>:<br>Christian-Froekjaer Jensen, Ph.D. 
-                 <br>Assistant Professor of Bioscience
-                 <br>Laboratory of Synthetic Genome Biology
+                 The Laboratory of Synthetic Genome Biology was located in building 2 - level 3 (Ibn Al-Haytham – Above Spine) at King Abdullah University of Science and Technology (KAUST).
+                 <br><i>Contact info</i>:<br>Christian Frøkjær-Jensen, Ph.D.
+                 <br>Assistant and Associate Professor of Bioscience at KAUST, 2017 to 2027
                  <br>Email: <a href=\"mailto:christianfj@gmail.com\">christianfj@gmail.com</a>
                       </p>")
                      )
