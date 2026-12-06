@@ -1,0 +1,12 @@
+#!/bin/sh
+# Runs the app on the 375 reference inputs and compares the results with the ones captured from Amhed Vargas's
+# unmodified code (tests/reference/expected). Usage:  docker run --rm <image> pirnai-check
+set -eu
+out=$(mktemp -d)
+cd /app
+if ! Rscript /app/tests/reference/capture_reference.R /app "$out" > "$out.log" 2>&1; then cat "$out.log"; exit 1; fi
+if diff -r /app/tests/reference/expected "$out" > "$out.diff"; then
+  echo "OK: all $(ls "$out" | grep -c '\.out$') reference cases give exactly the expected results."
+else
+  head -40 "$out.diff"; echo "FAILED: the results differ from the reference."; exit 1
+fi
