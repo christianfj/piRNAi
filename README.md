@@ -23,9 +23,9 @@ The project grew in several repositories. This one is the latest version of the 
 | Repository | What it is |
 |---|---|
 | **piRNAi** (this one) | the app, version of August 2022, with its database of target sequences |
-| [piRNAiBuilder](https://github.com/christianfj/piRNAiBuilder) | the first version of the app (2020); the paper's Code availability section cites it. Superseded by this repository |
-| [piRNAi-DB](https://github.com/christianfj/piRNAi-DB) | the first method (BLAST) for finding unique 20-mers, used to build the early database |
-| [CelegansHammingAlignments](https://github.com/christianfj/CelegansHammingAlignments) | the C++ program for the exhaustive Hamming-distance search that made the final database |
+| [piRNAiBuilder](https://github.com/christianfj/piRNAiBuilder) | the first version of the app (2020); the paper's Code availability section cites it. Superseded by this repository Archived: [10.5281/zenodo.24916145](https://doi.org/10.5281/zenodo.24916145) |
+| [piRNAi-DB](https://github.com/christianfj/piRNAi-DB) | the first method (BLAST) for finding unique 20-mers, used to build the early database Archived: [10.5281/zenodo.24916170](https://doi.org/10.5281/zenodo.24916170) |
+| [CelegansHammingAlignments](https://github.com/christianfj/CelegansHammingAlignments) | the C++ program for the exhaustive Hamming-distance search that made the final database Archived: [10.5281/zenodo.24916117](https://doi.org/10.5281/zenodo.24916117) |
 | [piRNAi_reprogramming](https://github.com/christianfj/piRNAi_reprogramming) | the analysis of the sequencing data of the paper (GEO [GSE165210](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165210)); also archived at [10.5281/zenodo.5599659](https://doi.org/10.5281/zenodo.5599659) |
 
 ## How the app works
